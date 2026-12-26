@@ -1,0 +1,16 @@
+E:\project\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.exe
+E:\project\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.deps.json
+E:\project\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.runtimeconfig.json
+E:\project\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.runtimeconfig.dev.json
+E:\project\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.dll
+E:\project\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.pdb
+E:\project\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+E:\project\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.AssemblyInfoInputs.cache
+E:\project\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.AssemblyInfo.cs
+E:\project\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.csproj.CoreCompileInputs.cache
+E:\project\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.dll
+E:\project\ConsoleApp1\obj\Debug\net10.0\refint\ConsoleApp1.dll
+E:\project\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.pdb
+E:\project\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.genruntimeconfig.cache
+E:\project\ConsoleApp1\obj\Debug\net10.0\ref\ConsoleApp1.dll
+E:\project\ConsoleApp1\obj\Debug\net10.0\ConsoleA.CB28C8CC.Up2Date

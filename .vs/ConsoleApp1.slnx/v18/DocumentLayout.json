@@ -1,0 +1,218 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\project\\ConsoleApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C2056215-B419-441A-9B48-8B9DC1FA57AB}|ConsoleApp1.csproj|e:\\project\\consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2056215-B419-441A-9B48-8B9DC1FA57AB}|ConsoleApp1.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2056215-B419-441A-9B48-8B9DC1FA57AB}|ConsoleApp1.csproj|e:\\project\\consoleapp1\\demoreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2056215-B419-441A-9B48-8B9DC1FA57AB}|ConsoleApp1.csproj|solutionrelative:demoreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2056215-B419-441A-9B48-8B9DC1FA57AB}|ConsoleApp1.csproj|e:\\project\\consoleapp1\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2056215-B419-441A-9B48-8B9DC1FA57AB}|ConsoleApp1.csproj|solutionrelative:baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2056215-B419-441A-9B48-8B9DC1FA57AB}|ConsoleApp1.csproj|e:\\project\\consoleapp1\\valueholder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2056215-B419-441A-9B48-8B9DC1FA57AB}|ConsoleApp1.csproj|solutionrelative:valueholder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2056215-B419-441A-9B48-8B9DC1FA57AB}|ConsoleApp1.csproj|e:\\project\\consoleapp1\\safelist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2056215-B419-441A-9B48-8B9DC1FA57AB}|ConsoleApp1.csproj|solutionrelative:safelist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2056215-B419-441A-9B48-8B9DC1FA57AB}|ConsoleApp1.csproj|e:\\project\\consoleapp1\\container.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2056215-B419-441A-9B48-8B9DC1FA57AB}|ConsoleApp1.csproj|solutionrelative:container.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2056215-B419-441A-9B48-8B9DC1FA57AB}|ConsoleApp1.csproj|e:\\project\\consoleapp1\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2056215-B419-441A-9B48-8B9DC1FA57AB}|ConsoleApp1.csproj|solutionrelative:employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2056215-B419-441A-9B48-8B9DC1FA57AB}|ConsoleApp1.csproj|e:\\project\\consoleapp1\\iprintable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2056215-B419-441A-9B48-8B9DC1FA57AB}|ConsoleApp1.csproj|solutionrelative:iprintable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2056215-B419-441A-9B48-8B9DC1FA57AB}|ConsoleApp1.csproj|e:\\project\\consoleapp1\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2056215-B419-441A-9B48-8B9DC1FA57AB}|ConsoleApp1.csproj|solutionrelative:irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2056215-B419-441A-9B48-8B9DC1FA57AB}|ConsoleApp1.csproj|e:\\project\\consoleapp1\\pair.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2056215-B419-441A-9B48-8B9DC1FA57AB}|ConsoleApp1.csproj|solutionrelative:pair.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2056215-B419-441A-9B48-8B9DC1FA57AB}|ConsoleApp1.csproj|e:\\project\\consoleapp1\\referenceholder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2056215-B419-441A-9B48-8B9DC1FA57AB}|ConsoleApp1.csproj|solutionrelative:referenceholder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DemoReport.cs",
+              "DocumentMoniker": "E:\\project\\ConsoleApp1\\DemoReport.cs",
+              "RelativeDocumentMoniker": "DemoReport.cs",
+              "ToolTip": "E:\\project\\ConsoleApp1\\DemoReport.cs",
+              "RelativeToolTip": "DemoReport.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T14:41:01.516Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "E:\\project\\ConsoleApp1\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "BaseEntity.cs",
+              "ToolTip": "E:\\project\\ConsoleApp1\\BaseEntity.cs",
+              "RelativeToolTip": "BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T14:13:03.878Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\project\\ConsoleApp1\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\project\\ConsoleApp1\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAgwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T13:43:46.717Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ValueHolder.cs",
+              "DocumentMoniker": "E:\\project\\ConsoleApp1\\ValueHolder.cs",
+              "RelativeDocumentMoniker": "ValueHolder.cs",
+              "ToolTip": "E:\\project\\ConsoleApp1\\ValueHolder.cs",
+              "RelativeToolTip": "ValueHolder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T14:02:38.272Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SafeList.cs",
+              "DocumentMoniker": "E:\\project\\ConsoleApp1\\SafeList.cs",
+              "RelativeDocumentMoniker": "SafeList.cs",
+              "ToolTip": "E:\\project\\ConsoleApp1\\SafeList.cs",
+              "RelativeToolTip": "SafeList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T14:16:37.099Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Container.cs",
+              "DocumentMoniker": "E:\\project\\ConsoleApp1\\Container.cs",
+              "RelativeDocumentMoniker": "Container.cs",
+              "ToolTip": "E:\\project\\ConsoleApp1\\Container.cs",
+              "RelativeToolTip": "Container.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T13:47:20.335Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "E:\\project\\ConsoleApp1\\Employee.cs",
+              "RelativeDocumentMoniker": "Employee.cs",
+              "ToolTip": "E:\\project\\ConsoleApp1\\Employee.cs",
+              "RelativeToolTip": "Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T14:10:58.916Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IPrintable.cs",
+              "DocumentMoniker": "E:\\project\\ConsoleApp1\\IPrintable.cs",
+              "RelativeDocumentMoniker": "IPrintable.cs",
+              "ToolTip": "E:\\project\\ConsoleApp1\\IPrintable.cs",
+              "RelativeToolTip": "IPrintable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T14:08:20.369Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "E:\\project\\ConsoleApp1\\IRepository.cs",
+              "RelativeDocumentMoniker": "IRepository.cs",
+              "ToolTip": "E:\\project\\ConsoleApp1\\IRepository.cs",
+              "RelativeToolTip": "IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T13:59:12.314Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Pair.cs",
+              "DocumentMoniker": "E:\\project\\ConsoleApp1\\Pair.cs",
+              "RelativeDocumentMoniker": "Pair.cs",
+              "ToolTip": "E:\\project\\ConsoleApp1\\Pair.cs",
+              "RelativeToolTip": "Pair.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAqwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T13:51:03.589Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ReferenceHolder.cs",
+              "DocumentMoniker": "E:\\project\\ConsoleApp1\\ReferenceHolder.cs",
+              "RelativeDocumentMoniker": "ReferenceHolder.cs",
+              "ToolTip": "E:\\project\\ConsoleApp1\\ReferenceHolder.cs",
+              "RelativeToolTip": "ReferenceHolder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T14:04:54Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
